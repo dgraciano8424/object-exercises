@@ -24,7 +24,4 @@ For example, let's say the HR department adds a "tshirtSize" field to each emplo
 Starter Code :
 */
 
-function transformEmployeeData(array) {
-  // your code here
-
-}
+function transformEmployeeData(array) {}

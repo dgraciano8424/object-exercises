@@ -24,3 +24,7 @@ Starter Code:
 function convertObjectToList(obj) {
   // your code here
 }
+
+function convert(obj) {
+  return Object.keys(obj).map((k) => [k, obj[k]]);
+}
